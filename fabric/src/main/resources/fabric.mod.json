@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "last_horizon",
+  "version": "${version}",
+  "name": "Last Horizon",
+  "description": "Capture a six-view panorama of your last world and use it on the title screen.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.thirdwick.lasthorizon.fabric.LastHorizonClient"
+    ]
+  },
+  "mixins": [
+    "last-horizon.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  },
+  "authors": [
+    "Tarot"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "com.thirdwick.lasthorizon.fabric264.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CameraMixin",
+    "CubeMapMixin",
+    "EntityRenderDispatcherMixin",
+    "GameRendererMixin",
+    "HudMixin",
+    "MinecraftMixin",
+    "OptionsScreenMixin",
+    "PanoramaMixin",
+    "PauseScreenMixin",
+    "ScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

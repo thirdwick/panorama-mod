@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.thirdwick.lasthorizon.fabric12111.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ScreenMixin",
+    "GameRendererMixin",
+    "CameraMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

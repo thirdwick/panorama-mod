@@ -1,0 +1,31 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.20.0-alpha.31'
+}
+
+version = '0.1.2'
+group = "com.thirdwick.lasthorizon"
+
+base {
+    archivesName = 'last-horizon-fabric-26.3'
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.166.2+26.3'
+    implementation project(':core')
+    include project(':core')
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}

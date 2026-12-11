@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.thirdwick.lasthorizon.fabric.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "TitleScreenMixin",
+    "GameRendererMixin",
+    "CameraMixin",
+    "GameMenuScreenMixin",
+    "GameMenuScreenDisconnectInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

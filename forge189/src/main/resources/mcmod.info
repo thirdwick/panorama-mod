@@ -1,0 +1,19 @@
+[
+  {
+    "modid": "last_horizon",
+    "name": "Last Horizon",
+    "description": "Capture a six-view panorama of your last world and use it on the title screen.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "clientSideOnly": true,
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "Tarot"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
